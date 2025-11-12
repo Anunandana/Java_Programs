@@ -1,0 +1,19 @@
+
+public class Sample extends Hello{
+
+	void OnText(String text) {
+		System.out.println(text);
+	}
+	
+	Sample(){
+		
+		Sample s=new Sample();
+		TextScanner ts=new TextScanner(s);
+		ts.scan();
+	}
+	
+	public static void main(String[] args) {
+		Sample s=new Sample();
+	}
+	
+}

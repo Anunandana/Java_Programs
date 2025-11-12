@@ -1,0 +1,24 @@
+!SESSION 2024-12-22 14:32:38.808 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.12
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_IN
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -data @noDefault
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2024-12-22 14:33:49.746
+!MESSAGE Loading 'file:/home/oem/.p2/org.eclipse.equinox.p2.core/cache/' failed. retry=1
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2024-12-22 14:33:49.750
+!MESSAGE Loading 'file:/home/oem/.p2/org.eclipse.equinox.p2.core/cache/' failed. retry=2
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2024-12-22 14:33:49.757
+!MESSAGE Loading 'file:/home/oem/.p2/org.eclipse.equinox.p2.core/cache/' failed. retry=1
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2024-12-22 14:33:49.757
+!MESSAGE Loading 'file:/home/oem/.p2/org.eclipse.equinox.p2.core/cache/' failed. retry=2
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2024-12-22 14:33:49.760
+!MESSAGE Loading 'file:/home/oem/.p2/pool/' failed. retry=1
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2024-12-22 14:33:49.760
+!MESSAGE Loading 'file:/home/oem/.p2/pool/' failed. retry=2

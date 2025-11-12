@@ -1,0 +1,12 @@
+
+public class Sample {
+
+	public static void main(String[] args) {
+
+		
+		SampleThread st1=new SampleThread();
+		Thread t1=new Thread(st1);
+		t1.start();
+	}
+
+}
